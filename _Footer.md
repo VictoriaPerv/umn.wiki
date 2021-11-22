@@ -1,0 +1,1 @@
+![](https://yandex.ru/images/search?text=диаграмма%20вариантов%20использования&from=tabbar&pos=4&img_url=https%3A%2F%2Fcf2.ppt-online.org%2Ffiles2%2Fslide%2F9%2F9BSznstNFJaypc0L2XGK36kPUfqdvA15WQE8VC%2Fslide-4.jpg&rpt=simage)
